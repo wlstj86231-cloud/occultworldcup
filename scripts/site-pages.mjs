@@ -9,7 +9,6 @@ const SISTERS = [
   ["농업 정책자금 백과", "https://policyfundpedia.com/", "농업 정책자금 종류와 신청 조건"],
   ["농기계 자산 수첩", "https://megapureunasset.kr/", "농기계 기록부·인수 점검·사고 기록"],
   ["영농폐기물 집하장 지도", "https://sumimap.com/", "우리 동네 영농폐기물 공동집하장 찾기"],
-  ["농기계 탁송 견적 비교", "https://tripmarking.com/", "탁송 견적 요청서와 견적 비교표"],
 ];
 const BORIBAY_ABOUT = "https://boribay.com/?utm_source=occultworldcup.com&amp;utm_medium=referral&amp;utm_campaign=support&amp;utm_content=about";
 

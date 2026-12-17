@@ -790,7 +790,7 @@ export const CATEGORIES = [
     links: {
       boribay: { label: "보리장터에서 근처 중고 농기계 매물 보기", url: boribay("MACHINERY", "result_machine") },
       boribay2: { label: "농기계 운송 업체 찾기(보리장터)", url: boribay("TRANSPORT", "result_machine") },
-      sister: { label: "탁송 견적을 같은 조건으로 비교하기", site: "농기계 탁송 견적 비교", url: "https://tripmarking.com/" },
+      sister: { label: "탁송 견적을 같은 조건으로 비교하기", site: "농기계 탁송 견적 비교", url: "https://tripmarking.com/agri/quote-compare/" },
       guides: [["중고 트랙터 마력 선택법", "/guides/tractor-horsepower-work-tool.html"], ["중고 트랙터 두 후보 확인표", "/tools/tractor-candidate-sheet.html"]],
     },
     page: {
